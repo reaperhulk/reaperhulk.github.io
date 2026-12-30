@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kinmyaku: support and privacy</title>
+<meta name="description" content="Help with Kinmyaku, a game about digging deep and mending with gold, and its privacy policy.">
+<meta name="theme-color" content="#1a4470">
+<link rel="icon" href="art/icon.png">
+<!-- The headings use Reggae One, copyright 2020 The Reggae Project Authors, under the SIL Open Font License 1.1 (https://openfontlicense.org). -->
+<style>
+@font-face { font-family: Reggae; src: url(art/reggae.woff2) format("woff2"); }
+:root { color-scheme: light; --rock: #1b2f60; --ink: #22284a; --cream: #f5e6c0; --gold: #e3ad45; --red: #a93d25; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--rock); color: var(--cream); font: 1.0625rem/1.6 Georgia, "Times New Roman", serif; overflow-x: clip; }
+.sky { position: relative; height: round(clamp(250px, 34vw, 430px), 1px); background: url(art/sky.avif) center bottom / 100% 135% no-repeat #dccfa0; overflow: hidden; }
+.sky div { position: absolute; }
+.sun { width: clamp(64px, 9vw, 112px); aspect-ratio: 1; left: 50%; margin-left: clamp(80px, 17vw, 250px); top: 25%; background: url(art/sun.avif) center / contain no-repeat; }
+.fuji { width: clamp(620px, 88vw, 1150px); aspect-ratio: 2160 / 564; left: 50%; translate: -50% 0; bottom: 20px; background: url(art/fuji.avif) center / contain no-repeat; }
+.mist { left: 0; right: 0; bottom: 60px; height: 110px; background: url(art/mist.avif) center / auto 100% repeat-x; }
+.far { left: 0; right: 0; bottom: 2px; height: 88px; background: url(art/far.avif) center / auto 100% repeat-x; }
+.village { width: 185px; height: 52px; left: 50%; margin-left: clamp(-255px, -48vw, -186px); bottom: 13px; }
+.village::before { content: ""; position: absolute; left: -68px; right: -68px; bottom: -13px; height: 19px; border-radius: 50% 50% 0 0 / 100% 100% 0 0; background: #17315c; }
+.village::after { content: ""; position: absolute; inset: 0; background: url(art/village.avif) center / contain no-repeat; }
+.near { left: 0; right: 0; bottom: -28px; height: 92px; background: url(art/near.avif) center / auto 100% repeat-x; }
+.rock { position: relative; overflow-x: clip; margin-top: -16px; padding: 0 max(16px, 5vw) 1rem; background: url(art/rock.avif) center top / max(1500px, 100%) auto no-repeat, linear-gradient(transparent 14px, #17315c 14px, #17315c 40px, transparent 90px) no-repeat; }
+.title { position: relative; display: grid; justify-items: center; padding: clamp(56px, 7vw, 92px) 0 clamp(36px, 5vw, 60px); text-align: center; }
+.title::before { content: ""; position: absolute; z-index: 0; left: 50%; top: clamp(8px, 1vw, 16px); width: clamp(720px, 82vw, 1060px); aspect-ratio: 2880 / 1815; translate: -50% 0; background: url(art/vein.avif) center / contain no-repeat; pointer-events: none; }
+.title > * { position: relative; }
+.title img { display: block; width: clamp(220px, 32vw, 400px); height: auto; }
+h1 { margin: .6rem 0 0; font: 400 clamp(1.7rem, 3.4vw, 2.4rem)/1.1 Reggae, Georgia, serif; letter-spacing: .08em; text-shadow: 0 2px 0 #101d40; }
+.title p { max-width: min(19rem, 62vw); margin: .7rem 0 1.4rem; padding: 0 .5rem; text-shadow: 0 0 10px var(--rock), 0 0 10px var(--rock), 0 0 4px var(--rock); }
+nav { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+nav a { display: inline-block; padding: .65rem 1.3rem; border: 2px solid #e2a184; border-radius: 6px; background: var(--red); color: #fff3d6; font: 400 1.05rem/1.3 Reggae, Georgia, serif; text-decoration: none; box-shadow: 0 0 0 2px #14213f; }
+nav a + a { background: #245587; border-color: #8fb0c4; }
+nav a:hover { filter: brightness(1.12); }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+section { position: relative; max-width: 43rem; margin: 0 auto; padding: clamp(1.5rem, 5vw, 2.75rem); border-radius: 8px; background: #efe0bb url(art/paper.avif); color: var(--ink); box-shadow: 0 0 0 3px #14213f, 0 0 0 5px var(--gold), 0 0 0 7px #14213f; }
+section a { color: #8c2f1a; overflow-wrap: anywhere; }
+h2 { margin: 0 3.5rem .75rem 0; font: 400 1.8rem/1.2 Reggae, Georgia, serif; }
+h3 { margin: 1.6rem 0 .2rem; font: 400 1.12rem/1.35 Reggae, Georgia, serif; color: #1f4a7a; }
+section p { margin: .4rem 0; }
+.seal { position: absolute; right: clamp(1.25rem, 4vw, 2.25rem); top: clamp(1.25rem, 4vw, 2rem); width: 40px; height: auto; }
+.line { display: block; width: min(80%, 440px); height: auto; margin: 2.2rem auto; }
+footer img { display: block; width: min(100%, 820px); height: auto; margin: 1.5rem auto 0; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="sun"></div><div class="mist" style="bottom:120px;opacity:.8"></div><div class="fuji"></div><div class="far"></div><div class="mist"></div><div class="village"></div><div class="near"></div></div>
+<main class="rock">
+<header class="title">
+<img src="art/word.avif" alt="" width="1017" height="498">
+<h1>Kinmyaku</h1>
+<p>A game about digging deep and mending with gold, for iPhone and iPad.</p>
+<nav><a href="#support">Support</a><a href="#privacy">Privacy policy</a></nav>
+</header>
+
+<section id="support">
+<h2>Support</h2>
+<p>Something broken, or stuck somewhere? Write to <a href="mailto:abacus4.prim@icloud.com">abacus4.prim@icloud.com</a>. It helps to say which device you play on and where in the mountain it happened. A screenshot helps too.</p>
+<h3>Where are my saved games?</h3>
+<p>On your device. If you are signed in to iCloud, they also sync to your other devices. If you have played on two devices separately, the game asks which one to keep.</p>
+<h3>Can the game be made easier?</h3>
+<p>Yes. Pause the game and open the Assist page. You can change it at any time.</p>
+</section>
+<img class="line" src="art/line.avif" alt="" width="720" height="48">
+<section id="privacy">
+<img class="seal" src="art/seal.avif" alt="" width="108" height="180">
+<h2>Privacy policy</h2>
+<p>Last changed on December 30, 2026.</p>
+<p>Kinmyaku does not collect any data about you. It has no account, no ads, no purchases, no analytics and no tracking.</p>
+<h3>Saved games</h3>
+<p>Your saved games and settings stay on your device. If you are signed in to iCloud, your saved games are also kept in your own private iCloud storage, so that your other devices can use them. The developer can't read them. Apple handles that storage under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+<p>To remove them, delete the game from your device, and delete its data under iCloud storage in the Settings app.</p>
+<h3>If you write to us</h3>
+<p>If you send an email, your address and message are used only to answer you.</p>
+<h3>If you test the game with TestFlight</h3>
+<p>Apple shares crash reports, the feedback and screenshots you choose to send, and basic details about your device with the developer. They are used only to fix and improve the game.</p>
+<h3>Children</h3>
+<p>Nothing is collected from anyone, children included.</p>
+<h3>Changes</h3>
+<p>If this policy ever changes, the new version will be on this page with a new date.</p>
+</section>
+<footer><img loading="lazy" src="art/cave.avif" alt="The miner holds up her lantern in a cave, with a cat asleep beside her." width="1170" height="680"></footer>
+</main>
+</body>
+</html>
